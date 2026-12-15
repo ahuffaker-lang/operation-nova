@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operation Nova: Evacuate Kepler-7</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+      font-family: monospace;
+    }
+    #game-container canvas { display: block; }
+    #game-container { position: relative; }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <script src="problems.js"></script>
+  <script src="logger.js"></script>
+  <script src="BootScene.js"></script>
+  <script src="CutsceneScene.js"></script>
+  <script src="StationScene.js"></script>
+  <script src="ProblemScene.js"></script>
+  <script src="EscapeScene.js"></script>
+  <script src="config.js"></script>
+</body>
+</html>
